@@ -8,7 +8,7 @@ pe.addTemplate("ParticleSquare");  // Adds a type of particle to spawn.
 components.add(pe);                // Add the Emitter component to the object. Done!
 ```
 
-That's all that's necessary to actually get the system up and running and spawning particles. Defaults are set up in the System automatically, so from here, you can customize the ParticleSystem by simply editing its fields, like so:
+That's all that's necessary to actually get the system up and running and spawning particles. Defaults are set up in the System automatically, so from here, you can customize the particle system by simply editing its fields, like so:
 
 ```java
 pe.gravityDirection = scene.gravity();
