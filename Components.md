@@ -22,20 +22,6 @@ The Health component is just that - a component for measuring the object's healt
 
 The Inventory component is at the moment, empty, but will manage inventories for game objects, allowing one to add things to the inventory or take them out.
 
-#MeshAnim
-
-The MeshAnim component is an animation component and borrows heavily from BDX's built-in SpriteAnim component. It works much the same except instead of shifting UV values to animate a mesh, it replaces the entire mesh, allowing you to use more complex, 3D models and animate them.
-
-```java
-spriteObj = children.get(0);
-meshAnim = new MeshAnim(spriteObj);
-meshAnim.add("PlayerWalk", new int[]{0, 1, 2, 3, 3, 2, 1, 0, 4, 5, 6, 6, 5, 4}, 30, true);
-meshAnim.play("PlayerWalk");
-components.add(meshAnim);
-```
-
-As an example, the above snippet creates a new MeshAnim component that operates on the sprite object (the first child of the calling object), and sets up a new animation. The animation is called "PlayerWalk". For this to work, the developer would define meshes with the name "PlayerWalk0", "PlayerWalk1", and so on. The MeshAnim component would then walk through the animation and replace the object's mesh as necessary to create an animation.
-
 #SnapAxis
 The SnapAxis component is used to snap an object on an axis to a particular position. Useful for objects that need to be locked to just 2 axes.
 
